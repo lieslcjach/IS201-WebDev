@@ -1,0 +1,118 @@
+body{
+    background-color: #FAF7F0;
+    font-family: Georgia, serif;
+    color: #36454F;
+}
+
+.resume-link {
+    display: block;
+    max-width: 900px;
+    margin: 20px auto;
+    color: inherit;
+    text-underline-offset: 4px;
+}
+
+h1 {
+    position: relative;
+    margin: 0;
+    padding: 24px 12px;
+    background: rgba(250, 247, 240, 0.82);
+    text-align: center;
+    font-size: clamp(30px, 6vw, 48px);
+}
+
+p {
+    text-align: center;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+.intro {
+    font-family: Arial, sans-serif;
+}
+
+.title-banner {
+    position: relative;
+    display: grid;
+    align-items: center;
+    max-width: 900px;
+    min-height: 300px;
+    margin: 20px auto;
+}
+
+.wildflowers {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.supplies {
+    max-width: 600px;
+    margin: 32px auto;
+    padding: clamp(18px, 4vw, 36px);
+    background-color: #fffefd;
+    border-radius: 16px;
+}
+
+.supplies h2 {
+    margin: 0 0 24px;
+    text-align: center;
+}
+
+.supplies ol {
+    margin: 0;
+    padding-left: 24px;
+    font-family: Arial, sans-serif;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.supplies ol > li + li {
+    margin-top: 16px;
+}
+
+.tutorial {
+    max-width: 700px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.tutorial iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 16px;
+}
+
+.color-palettes {
+    max-width: 990px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.color-palettes iframe {
+    display: block;
+    width: 100%;
+    height: 855px;
+    border: 0;
+}
+
+.game-link {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    background-color: #ffdae7;
+    color: #493541;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.game-link:hover,
+.game-link:focus-visible {
+    background-color: #f4b9cf;
+}
